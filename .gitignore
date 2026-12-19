@@ -1,47 +1,34 @@
-
-# Created by https://www.toptal.com/developers/gitignore/api/kicad
-# Edit at https://www.toptal.com/developers/gitignore?templates=kicad
-
-### KiCad ###
-# For PCBs designed using KiCad: https://www.kicad.org/
-# Format documentation: https://kicad.org/help/file-formats/
-
-# Temporary files
-*.000
+# KiCad 10 & KiBot build / backup / cache files
 *.bak
 *.bck
 *.kicad_pcb-bak
 *.kicad_sch-bak
-*-backups
+*-backups/
 *.kicad_prl
-*.sch-bak
-*~
-_autosave-*
-*auto_saved_files*
-*.tmp
-*-save.pro
-*-save.kicad_pcb
-*.zip
 fp-info-cache
-
-# Netlist files (exported from Eeschema)
+~*.lck
+*.lck
 *.net
-
-# Autorouter files (exported from Pcbnew)
 *.dsn
 *.ses
-
-# Exported BOM files
 *.xml
 *.csv
+*.rpt
+*.erc
+*.drc
+*.svg
+*.gbr
+*.drl
+*.pos
+*.wbk
+.history/
+build/
+build_kibot/
+*.bkp
+.$*
 
-### KiCad Patch ###
-rescue-backup/
-
-*.tsv
-bom/
-
-# Gerber export output
-out/
-gerber/
-# End of https://www.toptal.com/developers/gitignore/api/kicad
+# OS & editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
