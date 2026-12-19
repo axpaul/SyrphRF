@@ -9,7 +9,7 @@
 		(date "2026-12-18")
 		(rev "1.0")
 		(company "axpaul")
-		(comment 1 "RTC6705_VTX 30x30 mm Pinout")
+		(comment 1 "SyrphRF 30x30 mm Pinout")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x03"
@@ -1355,7 +1355,7 @@
 			(uuid "857beb43-9e79-5f21-b2a1-8fa17fd4a615")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "J1")
 					(unit 1)
@@ -1470,7 +1470,7 @@
 			(uuid "d57efb2c-0a36-5562-bba7-559e78e94392")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "J3")
 					(unit 1)
@@ -1548,7 +1548,7 @@
 			(uuid "12be4338-057b-50fb-9d67-bada5af326c4")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR108")
 					(unit 1)
@@ -1678,7 +1678,7 @@
 			(uuid "f76d0020-d68f-509c-af0b-1debfc9b775f")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "J2")
 					(unit 1)
@@ -1756,7 +1756,7 @@
 			(uuid "d5ee0ff5-14ea-5c05-9a3d-bf866de18ed0")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR106")
 					(unit 1)
@@ -1834,7 +1834,7 @@
 			(uuid "21539764-ca8a-575e-8517-5168393f6f68")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR107")
 					(unit 1)
@@ -1912,7 +1912,7 @@
 			(uuid "32e462b8-0819-5492-8694-a2afcc8dfe9b")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR105")
 					(unit 1)
@@ -1990,7 +1990,7 @@
 			(uuid "72b751e2-a97b-5f6c-9da2-f3da512a3f95")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR109")
 					(unit 1)
@@ -2068,7 +2068,7 @@
 			(uuid "fe5e2e9f-1304-57f2-b356-2cba6bf9fe54")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR103")
 					(unit 1)
@@ -2146,7 +2146,7 @@
 			(uuid "9adaae6e-ec69-5591-a05e-3784d50327fb")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/c0b00fc1-fb4b-59a4-9625-049baa85faaa"
 					(reference "#PWR104")
 					(unit 1)

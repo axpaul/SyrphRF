@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "RTC6705_VTX — 30x30 mm 4-Layer Castellated Module")
+		(title "SyrphRF — 30x30 mm 4-Layer Castellated Module")
 		(date "2026-12-18")
 		(rev "1.0")
 		(comment 1 "JLCPCB JLC04161H-7628 4-layer stackup (F.Cu RF / In1.Cu GND / In2.Cu PWR / B.Cu GND)")
@@ -161,7 +161,7 @@
 		(layer "Edge.Cuts")
 		(uuid "c9cb0c66-894a-5579-ac38-56a9a05c2829")
 	)
-	(gr_text "RTC6705_VTX 30x30mm (Phase 2: PCB layout pending)"
+	(gr_text "SyrphRF 30x30mm (Phase 2: PCB layout pending)"
 		(at 115 115 0)
 		(layer "Dwgs.User")
 		(uuid "4f7a65bf-e630-5692-b239-14bed37528c0")

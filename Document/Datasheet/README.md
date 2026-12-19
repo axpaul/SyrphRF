@@ -1,6 +1,6 @@
-# Datasheet & Documentation Index — RTC6705_VTX
+# Datasheet & Documentation Index — SyrphRF
 
-Index des documentations techniques des composants clés du module **RTC6705_VTX** (30 × 30 mm, trous crénelés au pas de 2,54 mm, 4 couches, montage face TOP).
+Index des documentations techniques des composants clés du module **SyrphRF** (30 × 30 mm, trous crénelés au pas de 2,54 mm, 4 couches, montage face TOP).
 
 | Composant | Rôle | Fabricant | MPN | LCSC | Fichier local / Statut |
 | :--- | :--- | :--- | :--- | :--- | :--- |

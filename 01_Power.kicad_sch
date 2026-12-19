@@ -9,7 +9,7 @@
 		(date "2026-12-18")
 		(rev "1.0")
 		(company "axpaul")
-		(comment 1 "RTC6705_VTX Power Supply")
+		(comment 1 "SyrphRF Power Supply")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -638,7 +638,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RTC6705_VTX:+3V3_MCU"
+		(symbol "SyrphRF:+3V3_MCU"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -766,7 +766,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RTC6705_VTX:+3V3_RF"
+		(symbol "SyrphRF:+3V3_RF"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -894,7 +894,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RTC6705_VTX:+3V3_RF_DIG"
+		(symbol "SyrphRF:+3V3_RF_DIG"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1022,7 +1022,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RTC6705_VTX:+3V3_RF_PA"
+		(symbol "SyrphRF:+3V3_RF_PA"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1150,7 +1150,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RTC6705_VTX:+3V3_RF_VCO"
+		(symbol "SyrphRF:+3V3_RF_VCO"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1278,7 +1278,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RTC6705_VTX:+5V_OSD"
+		(symbol "SyrphRF:+5V_OSD"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -2955,7 +2955,7 @@
 		(uuid "f741e054-d345-5ed7-97f3-fdd18c488cec")
 	)
 	(symbol
-		(lib_id "RTC6705_VTX:+3V3_MCU")
+		(lib_id "SyrphRF:+3V3_MCU")
 		(at 266.7 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -3023,7 +3023,7 @@
 			(uuid "3b7403a0-17ca-56a3-960d-e9c714eba33a")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR013")
 					(unit 1)
@@ -3137,7 +3137,7 @@
 			(uuid "380db95c-cf40-5686-b110-0c5bd0e44846")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C16")
 					(unit 1)
@@ -3251,7 +3251,7 @@
 			(uuid "0f6b5b1c-7141-592a-8f22-86f27246f110")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C12")
 					(unit 1)
@@ -3328,7 +3328,7 @@
 			(uuid "9ffd809e-170b-5f95-959c-7aaa453627ec")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#FLG002")
 					(unit 1)
@@ -3405,7 +3405,7 @@
 			(uuid "6e0de727-d5b8-582c-926d-a89b84be283c")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR015")
 					(unit 1)
@@ -3482,7 +3482,7 @@
 			(uuid "1473070a-8492-56eb-92ca-0a342711e3ae")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#FLG001")
 					(unit 1)
@@ -3559,7 +3559,7 @@
 			(uuid "09271325-c0a9-5c52-a854-56e0645c9b92")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR008")
 					(unit 1)
@@ -3568,7 +3568,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RTC6705_VTX:+3V3_RF_VCO")
+		(lib_id "SyrphRF:+3V3_RF_VCO")
 		(at 260.35 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -3636,7 +3636,7 @@
 			(uuid "ffab87f3-e87b-5426-86be-84b79205e7f6")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR025")
 					(unit 1)
@@ -3645,7 +3645,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RTC6705_VTX:+3V3_RF_PA")
+		(lib_id "SyrphRF:+3V3_RF_PA")
 		(at 260.35 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -3713,7 +3713,7 @@
 			(uuid "d3a8ca57-57a5-57ea-b20e-0b2c8c3647b2")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR022")
 					(unit 1)
@@ -3827,7 +3827,7 @@
 			(uuid "d607471f-715a-5dde-bd67-ecc8d014ac9a")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C3")
 					(unit 1)
@@ -3939,7 +3939,7 @@
 			(uuid "eaa3b680-ca82-518f-9912-e830ba048840")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "FB4")
 					(unit 1)
@@ -4016,7 +4016,7 @@
 			(uuid "aa98e18a-a76b-504c-8724-00a2b1a0b04b")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR020")
 					(unit 1)
@@ -4093,7 +4093,7 @@
 			(uuid "5aeb46d4-3428-51cc-9f20-98061e7e533a")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR026")
 					(unit 1)
@@ -4207,7 +4207,7 @@
 			(uuid "08ce2888-7ae7-5431-8109-2ba1005a2a33")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C4")
 					(unit 1)
@@ -4319,7 +4319,7 @@
 			(uuid "13d43aa8-5948-5be2-96fc-47d8971e3a2c")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "FB1")
 					(unit 1)
@@ -4440,7 +4440,7 @@
 			(uuid "1ab0d1f9-b71f-5ece-9b0a-6c51798a1e17")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "U3")
 					(unit 1)
@@ -4554,7 +4554,7 @@
 			(uuid "0ea87629-e9bf-5ead-ad01-37be5e64de3b")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C9")
 					(unit 1)
@@ -4668,7 +4668,7 @@
 			(uuid "cfa5803e-ae36-54a0-b1c0-62dfcff6d874")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "D1")
 					(unit 1)
@@ -4745,7 +4745,7 @@
 			(uuid "853fa0c7-0f0b-532b-9c59-070307be9554")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR012")
 					(unit 1)
@@ -4822,7 +4822,7 @@
 			(uuid "00fe83af-da27-5c32-b415-5c55f1397460")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR006")
 					(unit 1)
@@ -4936,7 +4936,7 @@
 			(uuid "81ee4e89-529e-5ead-bea4-9d14c7c18df4")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C7")
 					(unit 1)
@@ -4945,7 +4945,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RTC6705_VTX:+3V3_RF_DIG")
+		(lib_id "SyrphRF:+3V3_RF_DIG")
 		(at 260.35 135.89 0)
 		(unit 1)
 		(body_style 1)
@@ -5013,7 +5013,7 @@
 			(uuid "b57aa731-0261-5cd7-a5c8-7f6ddb60f190")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR028")
 					(unit 1)
@@ -5090,7 +5090,7 @@
 			(uuid "e65d2ecd-9f1e-55c8-8a07-482a5947dca3")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR027")
 					(unit 1)
@@ -5167,7 +5167,7 @@
 			(uuid "873861a2-dd10-5099-b7be-8a8b20688eee")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR004")
 					(unit 1)
@@ -5244,7 +5244,7 @@
 			(uuid "af453921-8bcb-5752-a57c-1c6f496428b0")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR010")
 					(unit 1)
@@ -5356,7 +5356,7 @@
 			(uuid "13d6258d-dedd-5967-b5c4-9bd8aea756a0")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "FB2")
 					(unit 1)
@@ -5433,7 +5433,7 @@
 			(uuid "a07098a6-e6f8-51ed-84dc-888cc1ea843d")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR021")
 					(unit 1)
@@ -5510,7 +5510,7 @@
 			(uuid "fd86c084-944e-559d-9dc0-bb3a861a37d9")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#FLG004")
 					(unit 1)
@@ -5587,7 +5587,7 @@
 			(uuid "fee9a354-a78e-5cba-bf5b-639ddd37aa46")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR014")
 					(unit 1)
@@ -5664,7 +5664,7 @@
 			(uuid "f21ba12c-ef91-58d7-8556-ea36795d1b6b")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR016")
 					(unit 1)
@@ -5741,7 +5741,7 @@
 			(uuid "fac74de7-8fc8-5028-b7ad-b4481abe76fe")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR002")
 					(unit 1)
@@ -5818,7 +5818,7 @@
 			(uuid "ccbadb3e-84ee-5f70-a237-4c40f52b75e6")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#FLG005")
 					(unit 1)
@@ -5930,7 +5930,7 @@
 			(uuid "750e1462-3091-5006-8439-2a6ecdb995d2")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "R2")
 					(unit 1)
@@ -6044,7 +6044,7 @@
 			(uuid "17b0f78c-7b16-5368-a4f3-7a80f23e23b5")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C2")
 					(unit 1)
@@ -6121,7 +6121,7 @@
 			(uuid "3e7d10f0-40c4-5dbc-8e2b-2f9e0ed83525")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#FLG006")
 					(unit 1)
@@ -6235,7 +6235,7 @@
 			(uuid "469b1ca2-a62a-51cb-b808-62603f15333c")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C11")
 					(unit 1)
@@ -6349,7 +6349,7 @@
 			(uuid "03a02b38-4b78-51ac-b7d8-51dad9fda1e4")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C14")
 					(unit 1)
@@ -6426,7 +6426,7 @@
 			(uuid "26881043-83bb-5730-8d6e-b5bd64a19d78")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR018")
 					(unit 1)
@@ -6540,7 +6540,7 @@
 			(uuid "f0c427fa-4d2c-5bb3-bb66-c6d7cf970a8d")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C5")
 					(unit 1)
@@ -6617,7 +6617,7 @@
 			(uuid "73b79297-2783-5b0f-88a8-6d8e394bfe0d")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR001")
 					(unit 1)
@@ -6694,7 +6694,7 @@
 			(uuid "e0b8aa24-5dac-5b73-9d15-b49ce732a13b")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR011")
 					(unit 1)
@@ -6703,7 +6703,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RTC6705_VTX:+3V3_RF")
+		(lib_id "SyrphRF:+3V3_RF")
 		(at 133.35 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -6771,7 +6771,7 @@
 			(uuid "b243c826-6984-58d8-a21c-a54bdb4d0ff4")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR019")
 					(unit 1)
@@ -6892,7 +6892,7 @@
 			(uuid "7a5ce6f7-11e7-5611-a7f8-4f3b4f807088")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "U2")
 					(unit 1)
@@ -7006,7 +7006,7 @@
 			(uuid "d2a271f7-4cdf-5f20-9df7-8182d6783e78")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C1")
 					(unit 1)
@@ -7083,7 +7083,7 @@
 			(uuid "b8a8538a-9eb1-5951-a41b-e954b5c655a0")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#FLG003")
 					(unit 1)
@@ -7195,7 +7195,7 @@
 			(uuid "b22067f2-dceb-5389-81bb-134ab6bc41cb")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "R1")
 					(unit 1)
@@ -7307,7 +7307,7 @@
 			(uuid "97b06265-0982-5628-b6c8-d9d86f879aad")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "FB3")
 					(unit 1)
@@ -7384,7 +7384,7 @@
 			(uuid "b47b4e44-403b-56d5-8059-f1bff0b3c888")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR024")
 					(unit 1)
@@ -7498,7 +7498,7 @@
 			(uuid "72caf45b-1d22-5fa1-8323-b7d760961ab4")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C10")
 					(unit 1)
@@ -7575,7 +7575,7 @@
 			(uuid "dccd4825-64d1-577e-ae07-b3c816c900ed")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR003")
 					(unit 1)
@@ -7652,7 +7652,7 @@
 			(uuid "9b8833b6-48b4-55ce-a3a3-6e62dd031ce3")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR005")
 					(unit 1)
@@ -7766,7 +7766,7 @@
 			(uuid "89bd1511-cbf1-5ed0-ae35-32ed92298c7c")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C15")
 					(unit 1)
@@ -7880,7 +7880,7 @@
 			(uuid "5fc78df1-0a34-5eb3-9bf5-11a10e515474")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C8")
 					(unit 1)
@@ -7957,7 +7957,7 @@
 			(uuid "828240db-e84d-5756-a106-21450b683255")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR009")
 					(unit 1)
@@ -8071,7 +8071,7 @@
 			(uuid "1a778dc5-d1aa-52e8-b5bf-bb00f3268684")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C6")
 					(unit 1)
@@ -8185,7 +8185,7 @@
 			(uuid "d7b469d4-53a9-50f6-a8c8-210ca084af1d")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "C13")
 					(unit 1)
@@ -8262,7 +8262,7 @@
 			(uuid "57663dd1-4961-5870-b06a-ffb55cafc0d9")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR017")
 					(unit 1)
@@ -8339,7 +8339,7 @@
 			(uuid "d445d9b3-6dc6-5604-b40c-7326e373403f")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR023")
 					(unit 1)
@@ -8348,7 +8348,7 @@
 		)
 	)
 	(symbol
-		(lib_id "RTC6705_VTX:+5V_OSD")
+		(lib_id "SyrphRF:+5V_OSD")
 		(at 127 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -8416,7 +8416,7 @@
 			(uuid "de0b52e8-8cd5-52e4-84f0-fe0b0b3a7541")
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3/2dc9279c-d3bf-564b-b449-ad4f59453534"
 					(reference "#PWR007")
 					(unit 1)

@@ -5,7 +5,7 @@
 	(uuid "03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3")
 	(paper "A4")
 	(title_block
-		(title "RTC6705_VTX — Top-Level Architecture")
+		(title "SyrphRF — Top-Level Architecture")
 		(date "2026-12-18")
 		(rev "1.0")
 		(company "axpaul")
@@ -24,7 +24,7 @@
 		)
 		(uuid "6451cb98-037e-5b99-9e63-93828f058333")
 	)
-	(text "RTC6705_VTX — 5.8 GHz Analog VTX + OSD Castellated Module (30 × 30 mm)"
+	(text "SyrphRF — 5.8 GHz Analog VTX + OSD Castellated Module (30 × 30 mm)"
 		(exclude_from_sim no)
 		(at 17.78 16 0)
 		(effects
@@ -742,7 +742,7 @@
 			)
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3"
 					(page "2")
 				)
@@ -890,7 +890,7 @@
 			)
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3"
 					(page "4")
 				)
@@ -1008,7 +1008,7 @@
 			)
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3"
 					(page "5")
 				)
@@ -1226,7 +1226,7 @@
 			)
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3"
 					(page "3")
 				)
@@ -1394,7 +1394,7 @@
 			)
 		)
 		(instances
-			(project "RTC6705_VTX"
+			(project "SyrphRF"
 				(path "/03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3"
 					(page "6")
 				)

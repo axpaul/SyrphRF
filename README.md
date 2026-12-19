@@ -1,6 +1,6 @@
-# RTC6705_VTX — Module VTX Analogique 5,8 GHz + OSD (30 × 30 mm)
+# SyrphRF — Module VTX Analogique 5,8 GHz + OSD (30 × 30 mm)
 
-Module émetteur vidéo analogique 5,8 GHz compact à **trous crénelés (*castellated holes*) au pas de 2,54 mm**, basé sur le **RTC6705** (sans PA externe, ~13 dBm / 20 mW), un contrôleur OSD **AT7456E** et un microcontrôleur **STM32G031G8U6**.
+Module émetteur vidéo analogique 5,8 GHz compact (gamme `Bee` / `Wasp`) à **trous crénelés (*castellated holes*) au pas de 2,54 mm**, basé sur le **RTC6705** (sans PA externe, ~13 dBm / 20 mW), un contrôleur OSD **AT7456E** et un microcontrôleur **STM32G031G8U6**.
 
 > **État du projet :** Phase 1 — **Schéma KiCad 10 complet & vérifié ERC** (routage PCB 4 couches à venir en Phase 2).
 
@@ -17,7 +17,7 @@ Module émetteur vidéo analogique 5,8 GHz compact à **trous crénelés (*caste
 
 | Feuille | Fichier | Contenu |
 | :--- | :--- | :--- |
-| Racine | [`RTC6705_VTX.kicad_sch`](./RTC6705_VTX.kicad_sch) | Vue hiérarchique globale, notes d'architecture et `PWR_FLAG` ERC |
+| Racine | [`SyrphRF.kicad_sch`](./SyrphRF.kicad_sch) | Vue hiérarchique globale, notes d'architecture et `PWR_FLAG` ERC |
 | 01 | [`01_Power.kicad_sch`](./01_Power.kicad_sch) | Protection `+5V`, filtre `+5V_OSD`, LDOs `U2`/`U3` et filtrage RF en étoile |
 | 02 | [`02_MCU.kicad_sch`](./02_MCU.kicad_sch) | `STM32G031G8U6`, reset, `BOOT0`, LED d'état, pull-ups OSD et résistances SPI |
 | 03 | [`03_OSD.kicad_sch`](./03_OSD.kicad_sch) | `AT7456E`, quartz 27 MHz, couplage CVBS 75 Ω et sortie `VID_OSD` |
@@ -35,7 +35,8 @@ Module émetteur vidéo analogique 5,8 GHz compact à **trous crénelés (*caste
 
 ## Livrables & Documentation
 
-- Schéma PDF complet : [`Document/RTC6705_VTX-schematic.pdf`](./Document/RTC6705_VTX-schematic.pdf)
-- Index des datasheets : [`Document/Datasheet/README.md`](./Document/Datasheet/README.md)
+- Schéma PDF complet : [`Document/SyrphRF-schematic.pdf`](./Document/SyrphRF-schematic.pdf)
+- Index des datasheets & références : [`Document/Datasheet/README.md`](./Document/Datasheet/README.md)
+- Schémas et documents de référence : [`Document/Reference/`](./Document/Reference/)
 - Datasheet RTC6705 : [`Document/Datasheet/RTC6705-DST-001.pdf`](./Document/Datasheet/RTC6705-DST-001.pdf)
 - Guide SPI RTC6705 : [`Document/Datasheet/RTC6705RTC6715_Programming_Guide.pdf`](./Document/Datasheet/RTC6705RTC6715_Programming_Guide.pdf)

@@ -1,4 +1,4 @@
 (sym_lib_table
   (version 7)
-  (lib (name "RTC6705_VTX")(type "KiCad")(uri "${KIPRJMOD}/Library/RTC6705_VTX.kicad_sym")(options "")(descr "Custom symbols for RTC6705_VTX module"))
+  (lib (name "SyrphRF")(type "KiCad")(uri "${KIPRJMOD}/Library/SyrphRF.kicad_sym")(options "")(descr "Custom symbols for SyrphRF module"))
 )
