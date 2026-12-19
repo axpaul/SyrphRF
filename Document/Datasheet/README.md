@@ -16,3 +16,21 @@ Index des documentations techniques des composants clés du module **RTC6705_VTX
 | `FB1`–`FB4` | Perles ferrite 600 Ω @ 100 MHz, 300 mA | Murata Electronics | `BLM15AG601SN1D` | `C76884` | 0402 |
 | `L1` | Self RF bias-tee 15 nH bobinée | Murata Electronics | `LQW15AN15NJ00D` | `C94079` | 0402 |
 | `SH1` | Cage de blindage RF (13,66×12,70 mm) | Laird Technologies | `BMI-S-201-F` | *(sourcing manuel)* | CMS |
+
+## Datasheets additionnelles (options PA externes)
+
+| Composant | Rôle | Fabricant | Fichier local |
+| :--- | :--- | :--- | :--- |
+| `RTC6659E` | Amplificateur de puissance (PA) RF 5,8 GHz | RichWave | [`RTC6659E-RichWave.pdf`](./RTC6659E-RichWave.pdf) |
+| `HMC406` | Amplificateur de puissance (PA) RF 5,8 GHz | Hittite / Analog Devices | [`hmc406.pdf`](./hmc406.pdf) |
+
+## Schémas et documents de référence (`../Reference/`)
+
+| Fichier | Description |
+| :--- | :--- |
+| [`cq-tv260.pdf`](../Reference/cq-tv260.pdf) | Numéro 260 de la revue *CQ-TV* (document de référence radioamateur / TV, 3,9 Mo). |
+| [`VTX 6705 Schematic v106.pdf`](../Reference/VTX%206705%20Schematic%20v106.pdf) | Schéma de référence d'un émetteur vidéo (VTX) basé sur RTC6705 (v1.06). |
+| [`5.8G发射RTC6705原理图.pdf`](../Reference/5.8G发射RTC6705原理图.pdf) | Schéma de référence d'émission 5,8 GHz autour du RTC6705 (PDF chinois). |
+| [`105355ij55nzn2flj3tl74.png`](../Reference/105355ij55nzn2flj3tl74.png) | Capture de schéma de référence RTC6705 (entrées vidéo/audio, quartz 8 MHz, adaptation RF et filtre). |
+| [`schematic_full.png`](../Reference/schematic_full.png) | Schéma de référence RichWave autour du RTC6701 (2,4 GHz, `RT9167A-33PB`, filtre `LF2012-B2R4FAA`). |
+| [`PXL_20250110_053416430.MP~2.jpg`](../Reference/PXL_20250110_053416430.MP~2.jpg) | Photo d'un schéma de référence RTC6705 5,8 GHz en mode SPI (`NA_RTC6705`, `RT9167A-33PB`, filtre `LF2012-B5R5FAA`, 5,8 Mo). |
