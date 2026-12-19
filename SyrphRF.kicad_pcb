@@ -8,10 +8,12 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "SyrphRF — 30x30 mm 4-Layer Castellated Module")
+		(title "SyrphRF - 30x30 mm 4-Layer Castellated Module")
 		(date "2026-12-18")
-		(rev "1.0")
-		(comment 1 "JLCPCB JLC04161H-7628 4-layer stackup (F.Cu RF / In1.Cu GND / In2.Cu PWR / B.Cu GND)")
+		(rev "V°1")
+		(company "BerryRocket")
+		(comment 1 "Paul Miailhe")
+		(comment 2 "JLCPCB JLC04161H-7628 4-layer stackup (F.Cu RF / In1.Cu GND / In2.Cu PWR / B.Cu GND)")
 	)
 	(layers
 		(0 "F.Cu" signal)

@@ -17,8 +17,8 @@ Module émetteur vidéo analogique 5,8 GHz compact (gamme `Bee` / `Wasp`) à **t
 
 | Feuille | Fichier | Contenu |
 | :--- | :--- | :--- |
-| Racine | [`SyrphRF.kicad_sch`](./SyrphRF.kicad_sch) | Vue hiérarchique globale, notes d'architecture et `PWR_FLAG` ERC |
-| 01 | [`01_Power.kicad_sch`](./01_Power.kicad_sch) | Protection `+5V`, filtre `+5V_OSD`, LDOs `U2`/`U3` et filtrage RF en étoile |
+| Racine | [`SyrphRF.kicad_sch`](./SyrphRF.kicad_sch) | Vue hiérarchique globale, spécifications système et résumé du brochage |
+| 01 | [`01_Power.kicad_sch`](./01_Power.kicad_sch) | Protection `+5V`, `PWR_FLAG` ERC, filtre `+5V_OSD`, LDOs `U2`/`U3` et filtrage RF en étoile |
 | 02 | [`02_MCU.kicad_sch`](./02_MCU.kicad_sch) | `STM32G031G8U6`, reset, `BOOT0`, LED d'état, pull-ups OSD et résistances SPI |
 | 03 | [`03_OSD.kicad_sch`](./03_OSD.kicad_sch) | `AT7456E`, quartz 27 MHz, couplage CVBS 75 Ω et sortie `VID_OSD` |
 | 04 | [`04_RF_RTC6705.kicad_sch`](./04_RF_RTC6705.kicad_sch) | `RTC6705`, quartz 8 MHz, boucle PLL, vidéo, audio stéréo, BPF et sélecteur RF |
@@ -36,6 +36,7 @@ Module émetteur vidéo analogique 5,8 GHz compact (gamme `Bee` / `Wasp`) à **t
 ## Livrables & Documentation
 
 - Schéma PDF complet : [`Document/SyrphRF-schematic.pdf`](./Document/SyrphRF-schematic.pdf)
+- Cartouche BerryRocket : [`Cartouche_BerryRocket.kicad_wks`](./Cartouche_BerryRocket.kicad_wks)
 - Index des datasheets & références : [`Document/Datasheet/README.md`](./Document/Datasheet/README.md)
 - Schémas et documents de référence : [`Document/Reference/`](./Document/Reference/)
 - Datasheet RTC6705 : [`Document/Datasheet/RTC6705-DST-001.pdf`](./Document/Datasheet/RTC6705-DST-001.pdf)

@@ -5,71 +5,95 @@
 	(uuid "03aa1d7f-ef9b-594d-a1eb-b54537dfc3f3")
 	(paper "A4")
 	(title_block
-		(title "SyrphRF — Top-Level Architecture")
+		(title "SyrphRF - Main")
 		(date "2026-12-18")
-		(rev "1.0")
-		(company "axpaul")
-		(comment 1 "30x30 mm 5.8 GHz Analog VTX + OSD Castellated Module")
+		(rev "V°1")
+		(company "BerryRocket")
+		(comment 1 "Paul Miailhe")
 	)
 	(lib_symbols)
+	(text "SyrphRF — 5.8 GHz Analog VTX + OSD Castellated Module (30 x 30 mm)"
+		(exclude_from_sim no)
+		(at 17.78 16.5 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+				(italic yes)
+				(color 0 0 210 1)
+			)
+			(justify left)
+		)
+		(uuid "0b94751f-f140-5392-b38e-5539655e7a07")
+	)
 	(text "Global power rails:\n+5V, +5V_OSD\n+3V3_MCU, +3V3_RF\n+3V3_RF_PA, _VCO, _DIG\nGND"
 		(exclude_from_sim no)
-		(at 23 42 0)
+		(at 23 41 0)
 		(effects
 			(font
-				(size 0.95 0.95)
-				(color 55 70 90 1)
+				(size 0.98 0.98)
+				(color 0 0 180 1)
 			)
 			(justify left)
 		)
-		(uuid "6451cb98-037e-5b99-9e63-93828f058333")
-	)
-	(text "SyrphRF — 5.8 GHz Analog VTX + OSD Castellated Module (30 × 30 mm)"
-		(exclude_from_sim no)
-		(at 17.78 16 0)
-		(effects
-			(font
-				(size 2.2 2.2)
-				(bold yes)
-				(color 25 55 105 1)
-			)
-			(justify left)
-		)
-		(uuid "c9920762-5603-54eb-ae96-9cf573044c97")
+		(uuid "92296e27-c8cb-5c91-8c05-bd443b1779e8")
 	)
 	(text "STM32G031G8U6 (MCU) + AT7456E (OSD) + RTC6705 (+13 dBm, no external PA) | 4-layer TOP-only | 2.54 mm castellated"
 		(exclude_from_sim no)
-		(at 17.78 21.2 0)
+		(at 17.78 21.5 0)
 		(effects
 			(font
-				(size 1.05 1.05)
-				(color 70 80 95 1)
+				(size 1 1)
+				(italic yes)
+				(color 0 0 210 1)
 			)
 			(justify left)
 		)
-		(uuid "ce9666dd-52c3-54df-b810-3e897abf5b59")
+		(uuid "9ed57e77-c229-5dc6-99bb-e717d9d7a8b6")
 	)
-	(text_box "MODULE SPECIFICATION (Phase 1: Schematic)\n- 30 x 30 mm, 4-layer FR4 (JLCPCB), TOP-only SMD\n- Castellated holes: 2.54 mm pitch (W:8p, S:8p, E:3p RF)\n- Power in: regulated +5V (no switching reg on module)\n  -> +5V_OSD (FB1) | U2/U3 LP5907-3.3 (RF / MCU)\n- RF: RTC6705 +13 dBm -> DEA165538BT BPF\n  -> zero-stub selector: R44 (RF_OUT) / R45 DNP (U.FL)\n- Audio 6.0 / 6.5 MHz stereo included (DNP-friendly)\n- Carrier RF: GND-RF_OUT-GND, 50 Ohm CPWG"
+	(text_box "Castellated Pinout Summary (TOP view, 2.54 mm pitch)\nWEST  J1 (8p): +5V | GND | VID_IN | GND | AUD_L | AUD_R | GND | VID_OSD_OUT\nSOUTH J2 (8p): GND | TX | RX | SWDIO | SWCLK/BOOT0 | NRST | SCL | SDA\nEAST  J3 (3p): GND | RF_OUT (50 Ohm CPWG) | GND   [North edge free]"
 		(exclude_from_sim no)
-		(at 200.66 121.92 0)
-		(size 81.28 36.83)
-		(margins 1.5 1.2 1.5 1.2)
+		(at 20.32 161.29 0)
+		(size 87.63 27.94)
+		(margins 1.8 1.4 1.8 1.4)
 		(stroke
-			(width 0.15)
+			(width 0.18)
 			(type solid)
-			(color 120 140 165 1)
+			(color 0 0 210 1)
 		)
 		(fill
-			(type color)
-			(color 247 250 253 1)
+			(type none)
 		)
 		(effects
 			(font
-				(size 0.88 0.88)
+				(size 0.8 0.8)
+				(color 0 0 210 1)
 			)
 			(justify left top)
 		)
-		(uuid "cb180eb4-7209-5ffa-ad61-a56e8d9b1102")
+		(uuid "2479b955-0b7d-52d3-9c63-97528acae11d")
+	)
+	(text_box "System Specification (Phase 1: Schematic)\n- Form factor: 30 x 30 mm, 4-layer FR4 (JLC04161H-7628)\n- Assembly: 100% TOP-side SMD, continuous GND on B.Cu\n- Edge pads: 2.54 mm castellation (W:8p, S:8p, E:3p RF)\n- Power: regulated +5V input, zero switching reg on board\n- RF: RTC6705 (+13 dBm) -> DEA165538BT BPF -> R44/R45\n- Audio: 6.0 / 6.5 MHz stereo subcarriers (DNP-friendly)\n- Carrier RF transition: GND-RF_OUT-GND 50 Ohm CPWG"
+		(exclude_from_sim no)
+		(at 204.47 121.92 0)
+		(size 80.01 35.56)
+		(margins 1.8 1.4 1.8 1.4)
+		(stroke
+			(width 0.18)
+			(type solid)
+			(color 0 0 210 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 0.84 0.84)
+				(color 0 0 210 1)
+			)
+			(justify left top)
+		)
+		(uuid "699e3301-107f-5015-ac54-760bfeb64a43")
 	)
 	(wire
 		(pts
