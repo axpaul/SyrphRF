@@ -1,5 +1,7 @@
 # SyrphRF — Module VTX Analogique 5,8 GHz + OSD (30 × 30 mm)
 
+[![KiLaunch Hardware CI](https://github.com/axpaul/SyrphRF/actions/workflows/kibot.yml/badge.svg)](https://github.com/axpaul/SyrphRF/actions/workflows/kibot.yml)
+
 Module émetteur vidéo analogique 5,8 GHz compact (gamme `Bee` / `Wasp`) à **trous crénelés (*castellated holes*) au pas de 2,54 mm**, basé sur le **RTC6705** (sans PA externe, ~13 dBm / 20 mW), un contrôleur OSD **AT7456E** et un microcontrôleur **STM32G031G8U6**.
 
 > **État du projet :** Phase 1 — **Schéma KiCad 10 complet & vérifié ERC** (routage PCB 4 couches à venir en Phase 2).
